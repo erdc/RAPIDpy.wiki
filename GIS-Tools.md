@@ -5,6 +5,7 @@ from RAPIDpy.gis.workflow import CreateAllStaticRAPIDFiles
 if __name__=="__main__":
     in_drainage_line = "/path/to/drainage_line.shp"
     in_catchment = "/path/to/catchment.shp"
+    rapid_folder = "/path/to/rapid/output"
     CreateAllStaticRAPIDFiles(in_drainage_line=in_drainage_line,
                               river_id="HydroID",
                               length_id="LENGTHKM",
@@ -12,7 +13,7 @@ if __name__=="__main__":
                               next_down_river_id="NextDownID",
                               in_catchment=in_catchment,
                               catchment_river_id="DrainLnID",
-                              rapid_output_folder,
+                              rapid_output_folder=rapid_folder,
                               kfac_celerity=1000.0/3600.0, #this is the default (1km/hr converted to m/s)
                               kfac_formula_type=3, #default is 3
                               kfac_length_units="km", #length units (default is km)
