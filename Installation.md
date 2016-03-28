@@ -20,6 +20,7 @@ Downloaded Cygwin (64-bit) (https://www.cygwin.com/) with these dependencies:
 - gdb
 - git
 - make
+- netcdf
 - openmpi
 - time
 
@@ -51,7 +52,26 @@ Then install packages listed above.
 ```
 $ brew install homebrew/science/netcdf
 ```
-##Step 3: Install RAPIDpy
+##Step 4: (Optional) Install GIS Dependencies
+If you want to use the GIS preprocessing tools, this section helps you install the dependencies.
+
+### Install GDAL:
+#### Ubuntu:
+```
+$ sudo apt-get install gdal libproj-dev
+```
+#### RedHat/CentOS:
+```
+$ sudo yum install gdal proj-devel
+```
+### Install Rtree: http://toblerity.org/rtree/install.html
+
+### Install Spatial Python libraries
+```
+# pip install scipy, shapely, pyproj, gdal, rtree
+```
+
+##Step 4: Install RAPIDpy
 To get the latest stable version:
 ```
 $ sudo su
