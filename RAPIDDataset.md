@@ -1,5 +1,3 @@
-#Dataset Manager
-
 This is a wrapper for the RAPID Qout netCDF file. Here are some basic examples for useage.
 
 ```python
