@@ -1,5 +1,5 @@
 #GIS Tools
-
+##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
 from RAPIDpy.gis.workflow import CreateAllStaticRAPIDFiles
@@ -7,7 +7,7 @@ if __name__=="__main__":
     in_drainage_line = "/path/to/drainage_line.shp"
     in_catchment = "/path/to/catchment.shp"
     CreateAllStaticRAPIDFiles(in_drainage_line=in_drainage_line,
-                              river_id="COMID",
+                              river_id="HydroID",
                               length_id="LENGTHKM",
                               slope_id="SLOPE",
                               next_down_river_id="NextDownID",
@@ -20,4 +20,18 @@ if __name__=="__main__":
                               lambda_k=0.35, #k multiplying factor (default is 0.35)
                               x_value=0.3, #Muskingum X [0-0.5] (default is 0.3)
                              )
+```
+##Weight Table Files
+To generate the ECMWF weight table files
+```python
+from RAPIDpy.gis.workflow import CreateAllStaticECMWFFiles
+if __name__=="__main__":
+    in_catchment = "/path/to/catchment.shp"
+    rapid_folder = "/path/to/rapid/output"
+    rapid_connect = "/path/to/rapid_connect.csv"
+    CreateAllStaticECMWFFiles(in_catchment=in_catchment,
+                              catchment_river_id="HydroID",
+                              rapid_output_folder=rapid_folder,
+                              rapid_connect_file=rapid_connect,
+                              )
 ```
