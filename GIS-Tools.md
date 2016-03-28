@@ -21,7 +21,7 @@ if __name__=="__main__":
                              )
 ```
 ##Weight Table Files
-The weight tables are generated using an area weighted method. 
+The weight tables are generated using an area weighted method based initially used in Esri's RAPID_Toolbox. 
 
 To learn more, see:
  
