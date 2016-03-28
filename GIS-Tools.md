@@ -23,7 +23,8 @@ if __name__=="__main__":
 ##Weight Table Files
 The weight tables are generated using an area weighted method. 
 
-To learn more, see: 
+To learn more, see:
+ 
 Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
 http://scholarsarchive.byu.edu/etd/5272
 
