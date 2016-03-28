@@ -1,3 +1,5 @@
+For these tools to work, you need GIS dependencies installed (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation#step-4-optional-install-gis-dependencies).
+
 ##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
