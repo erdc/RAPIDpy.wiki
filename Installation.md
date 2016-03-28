@@ -64,7 +64,8 @@ $ sudo apt-get install gdal libproj-dev
 ```
 $ sudo yum install gdal proj-devel
 ```
-### Install Rtree: http://toblerity.org/rtree/install.html
+### Install Rtree: 
+See: http://toblerity.org/rtree/install.html
 
 ### Install Spatial Python libraries
 ```
