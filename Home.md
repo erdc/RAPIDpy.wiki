@@ -1,5 +1,3 @@
-#Welcome to the RAPIDpy wiki!
-
 Look to the links on the right for information about using RAPIDpy.
 
 ##What is RAPIDpy?
