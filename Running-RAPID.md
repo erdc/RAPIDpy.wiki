@@ -1,6 +1,3 @@
-#How to use:
-
-##Running RAPID
 ### Step 1: Initialize the RAPID manager class. 
 - First, add the path to you rapid executable location. 
 - Next, you need to either tell it how many processors to 
