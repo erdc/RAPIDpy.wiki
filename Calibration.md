@@ -19,8 +19,9 @@ rapid_manager.generate_usgs_avg_daily_flows_opt(reach_id_gage_id_file=join(main,
 												out_stream_id_file=join(main,"streamid_2000_2014.csv"))
 ```
 
-##Generate Kfac file
-To use this tool, you will need the GIS functions enabled.
+##Muskingum K File
+###Generate Muskingum Kfac file
+To use this tool, you will need the GIS functions enabled (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation#step-4-optional-install-gis-dependencies).
 
 There are three formula options:
 
@@ -43,4 +44,17 @@ if __name__=="__main__":
                             in_connectivity_file=rapid_connect_file,
                             out_kfac_file=out_kfac_file,
                             length_units="km", #length units (default is km))
+```
+
+###Generate Muskingum K file
+After calibrating with RAPID and you get a value for lambda, use this to
+generate the Muskigum K file.
+```python
+from RAPIDpy.gis.muksingum import CreateMuskingumKfacFile
+if __name__=="__main__":
+    in_kfac_file = "/path/to/rapid/input/kfac.csv"
+    out_k_file = "/path/to/rapid/input/k.csv"
+    CreateMuskingumKFile(lambda_k=0.35,
+                         in_kfac_file=in_kfac_file,
+                         out_k_file=out_k_file)
 ```
