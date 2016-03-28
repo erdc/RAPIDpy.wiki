@@ -1,4 +1,3 @@
-##Inflow from Land Surface Models
 Code to use to prepare input data for RAPID from Land Surface Models (LSM) such as ECMWF ERA Interim Data or NASA GLDAS/NLDAS/LIS data.
 
 ##Step 1: Create folders for RAPID input and output
