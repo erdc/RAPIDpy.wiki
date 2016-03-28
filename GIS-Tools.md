@@ -35,3 +35,19 @@ if __name__=="__main__":
                               rapid_connect_file=rapid_connect,
                               )
 ```
+To generate the ECMWF weight table files
+```python
+from RAPIDpy.gis.workflow import CreateWeightTableLDAS
+if __name__=="__main__":
+    in_ldas_nc = "/path/to/nldas.nc"
+    in_catchment = "/path/to/catchment.shp"
+    rapid_connect = "/path/to/rapid_connect.csv"
+    weight_file = "/path/to/rapid/output/weight_nldas.csv"
+    CreateWeightTableLDAS(in_ldas_nc=in_ldas_nc,
+                          in_nc_lon_var="lon_110",
+                          in_nc_lat_var="lat_110",
+                          in_catchment_shapefile=in_catchment, 
+                          river_id="HydroID",
+                          in_rapid_connect=rapid_connect, 
+                          out_weight_table=weight_file)
+```
