@@ -6,8 +6,8 @@ In this instance:
 $ cd $HOME
 $ mkdir -p rapid-io/input rapid-io/output
 ```
-##Step 2: Change the locations in the files
-Here is an example script to use the code.
+##Step 2: Create script using LSM process
+Here is an example script to use the code (ex. ~/run_lsm.py).
 ```python
 from datetime import datetime
 from RAPIDpy.inflow import run_lsm_rapid_process
@@ -32,7 +32,7 @@ if __name__ == "__main__":
     )
 ```
 
-##Step 8: Add RAPID files to the work/rapid/input directory
+##Step 3: Add RAPID files to the work/rapid/input directory
 Make sure the directory is in the format [watershed name]-[subbasin name]
 with lowercase letters, numbers, and underscores only. No spaces!
 
@@ -48,4 +48,8 @@ riv_bas_id.csv
 weight_era_t511.csv
 weight_nldas.csv
 x.csv
+```
+##Step 4: Run the code
+```
+$ python ~/run_lsm.py
 ```
