@@ -39,5 +39,6 @@ k.csv
 rapid_connect.csv
 riv_bas_id.csv
 weight_era_t511.csv
+weight_nldas.csv
 x.csv
 ```
