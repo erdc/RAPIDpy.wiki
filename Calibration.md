@@ -18,3 +18,29 @@ rapid_manager.generate_usgs_avg_daily_flows_opt(reach_id_gage_id_file=join(main,
 												out_streamflow_file=join(main,"streamflow_2000_2014.csv"), 
 												out_stream_id_file=join(main,"streamid_2000_2014.csv"))
 ```
+
+##Generate Kfac file
+To use this tool, you will need the GIS functions enabled.
+
+There are three formula options:
+
+1. River Length/Celerity
+2. Eta*River Length/Sqrt(River Slope)
+3. Eta*River Length/Sqrt(River Slope) - filters outliers using [0.05, 0.95]
+
+```python
+from RAPIDpy.gis.muksingum import CreateMuskingumKfacFile
+if __name__=="__main__":
+    in_drainage_line = "/path/to/drainage_line.shp"
+    rapid_connect_file = "/path/to/rapid/input/rapid_connect.csv"
+    out_kfac_file = "/path/to/rapid/input/kfac.csv"
+    CreateMuskingumKfacFile(in_drainage_line,
+                            stream_id="HydroID",
+                            length_id="LENGTHKM",
+                            slope_id="SLOPE",
+                            celerity=1000.0/3600.0, #units are m/s
+                            formula_type=3, #default is 3
+                            in_connectivity_file=rapid_connect_file,
+                            out_kfac_file=out_kfac_file,
+                            length_units="km", #length units (default is km))
+```
