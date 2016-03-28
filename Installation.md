@@ -1,0 +1,76 @@
+#Installation
+
+##Step 1: Install RAPID
+
+### Before Installation Steps:
+#### Ubuntu:
+```
+$ sudo apt-get install gfortran g++ openmpi-bin
+```
+#### RedHat/CentOS:
+```
+$ sudo yum install gcc-c++ gcc-gfortran openmpi
+```
+#### Windows with Cygwin:
+Downloaded Cygwin (64-bit) (https://www.cygwin.com/) with these dependencies:
+- dos2unix
+- gcc-core
+- gcc-fortran
+- gcc-g++
+- gdb
+- git
+- make
+- openmpi
+- time
+
+### Installation Steps:
+- Look here for a script to download and install prereqs: http://rapid-hub.org/download.html
+- Follow the instructions on page 10-14: http://rapid-hub.org/docs/RAPID_Azure.pdf
+
+##Step 2: Install netCDF4
+###On Ubuntu:
+```
+$ sudo apt-get install python-dev zlib1g-dev libhdf5-serial-dev libnetcdf-dev
+```
+###On Redhat/CentOS 7:
+```
+$ sudo yum install netcdf4-python python-devel hdf5-devel netcdf-devel
+```
+If you are on RHEL 7 and having troubles, add the epel repo:
+```
+$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+$ sudo rpm -Uvh epel-release-7*.rpm
+```
+If you are on CentOS 7 and having troubles, add the epel repo:
+```
+$ sudo yum install epel-release
+```
+Then install packages listed above.
+
+###On OSX:
+```
+$ brew install homebrew/science/netcdf
+```
+##Step 3: Install RAPIDpy
+To get the latest stable version:
+```
+$ sudo su
+# pip install RAPIDpy
+$ exit
+```
+To install the latest version:
+```
+$ git clone https://github.com/erdc-cm/RAPIDpy.git
+$ cd RAPIDpy
+$ sudo su
+# python setup.py install
+$ exit
+```
+To develop on the latest version:
+```
+$ git clone https://github.com/erdc-cm/RAPIDpy.git
+$ cd RAPIDpy
+$ sudo su
+# python setup.py develop
+$ exit
+```
