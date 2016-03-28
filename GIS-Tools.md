@@ -1,4 +1,3 @@
-#GIS Tools
 ##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
@@ -22,7 +21,13 @@ if __name__=="__main__":
                              )
 ```
 ##Weight Table Files
-To generate the ECMWF weight table files
+The weight tables are generated using an area weighted method. 
+
+To learn more, see: 
+Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
+http://scholarsarchive.byu.edu/etd/5272
+
+###To generate the ECMWF weight table files
 ```python
 from RAPIDpy.gis.workflow import CreateAllStaticECMWFFiles
 if __name__=="__main__":
@@ -35,7 +40,7 @@ if __name__=="__main__":
                               rapid_connect_file=rapid_connect,
                               )
 ```
-To generate the ECMWF weight table files
+###To generate the NLDAS/GLDAS weight table files
 ```python
 from RAPIDpy.gis.workflow import CreateWeightTableLDAS
 if __name__=="__main__":
