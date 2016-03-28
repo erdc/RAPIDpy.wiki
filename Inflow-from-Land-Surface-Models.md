@@ -28,6 +28,7 @@ if __name__ == "__main__":
         generate_initialization_file=False, #if you want to generate qinit file from end of RAPID simulation
         use_all_processors=True, #defaults to use all processors available
         num_processors=1, #you can change this number if use_all_processors=False
+        cygwin_bin_location="" #if you are using Windows with Cygwin
     )
 ```
 
