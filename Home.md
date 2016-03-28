@@ -1,7 +1,8 @@
-Welcome to the RAPIDpy wiki!
+#Welcome to the RAPIDpy wiki!
 
-# RAPIDpy
+Look to the links on the right for information about using RAPIDpy.
 
+##What is RAPIDpy?
 RAPIDpy is a python interface for RAPID that assists to prepare inputs, runs the RAPID program, and provides post-processing utilities.
 More information about installation and the input parameters for RAPID can be found at http://rapid-hub.org.
 The source code for RAPID is located at https://github.com/c-h-david/rapid/.
