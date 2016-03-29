@@ -58,11 +58,11 @@ If you want to use the GIS preprocessing tools, this section helps you install t
 ### Install GDAL:
 #### Ubuntu:
 ```
-$ sudo apt-get install gdal libproj-dev
+$ sudo apt-get install gdal libproj-dev libgeos-dev
 ```
 #### RedHat/CentOS:
 ```
-$ sudo yum install gdal proj-devel
+$ sudo yum install gdal proj-devel geos
 ```
 ### Install Rtree: 
 See: http://toblerity.org/rtree/install.html
