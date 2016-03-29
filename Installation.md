@@ -69,7 +69,7 @@ See: http://toblerity.org/rtree/install.html
 
 ### Install spatial python libraries
 ```
-# pip install scipy, shapely, pyproj, gdal, rtree
+# pip install scipy shapely pyproj gdal rtree
 ```
 
 ##Step 4: Install RAPIDpy
