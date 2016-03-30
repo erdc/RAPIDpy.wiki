@@ -52,7 +52,7 @@ Then install packages listed above.
 ```
 $ brew install homebrew/science/netcdf
 ```
-##Step 4: (Optional) Install GIS Dependencies
+##Step 3: (Optional) Install GIS Dependencies
 If you want to use the GIS preprocessing tools, this section helps you install the dependencies.
 
 ### Install GDAL:
