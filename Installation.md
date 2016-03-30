@@ -1,5 +1,3 @@
-#Installation
-
 ##Step 1: Install RAPID
 
 ### Before Installation Steps:
