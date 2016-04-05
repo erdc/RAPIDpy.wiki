@@ -53,21 +53,21 @@ $ brew install homebrew/science/netcdf
 ##Step 3: (Optional) Install GIS Dependencies
 If you want to use the GIS preprocessing tools, this section helps you install the dependencies.
 
-### Install GDAL:
+### Install GDAL/GEOS/SCIPY:
 #### Ubuntu:
 ```
-$ sudo apt-get install gdal-bin libproj-dev libgeos-dev
+$ sudo apt-get install gdal-bin libproj-dev libgeos-dev python-scipy
 ```
 #### RedHat/CentOS:
 ```
-$ sudo yum install gdal proj-devel geos
+$ sudo yum install gdal proj-devel geos scipy
 ```
 ### Install Rtree: 
 See: http://toblerity.org/rtree/install.html
 
 ### Install spatial python libraries
 ```
-# pip install scipy shapely pyproj gdal rtree
+# pip install shapely pyproj gdal rtree
 ```
 
 ##Step 4: Install RAPIDpy
