@@ -1,5 +1,7 @@
 For these tools to work, you need GIS dependencies installed (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation).
 
+To generate your own network from a DEM see: https://github.com/erdc-cm/RAPIDpy/wiki/Generating-Stream-Network
+
 ##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
