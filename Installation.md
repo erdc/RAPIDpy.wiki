@@ -1,3 +1,5 @@
+If you want to use Anaconda, see: https://github.com/erdc-cm/RAPIDpy/blob/master/.travis.yml
+
 ##Step 1: Install RAPID
 
 ### Before Installation Steps:
@@ -26,12 +28,27 @@ Downloaded Cygwin (64-bit) (https://www.cygwin.com/) with these dependencies:
 - Look here for a script to download and install prereqs: http://rapid-hub.org/download.html
 - Follow the instructions on page 10-14: http://rapid-hub.org/docs/RAPID_Azure.pdf
 
-##Step 2: Install netCDF4
-###On Ubuntu:
+##Step 2: Install Python Packages
+###Method 1: Use Anaconda
+See: https://github.com/erdc-cm/RAPIDpy/blob/master/.travis.yml
+```
+$ wget http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh -O miniconda.sh
+$ chmod +x miniconda.sh
+$ ./miniconda.sh -b
+$ export PATH=$HOME/miniconda2/bin:$PATH
+$ conda update --yes conda
+$ conda install --yes python=$TRAVIS_PYTHON_VERSION nose numpy scipy netCDF4 gdal shapely
+$ export GDAL_DATA=$HOME/miniconda2/share/gdal
+$ pip install pyproj
+$ conda install --yes -c https://conda.anaconda.org/ioos rtree
+```
+###Method 2: Manual install
+####2a: Install netCDF4
+#####On Ubuntu:
 ```
 $ sudo apt-get install python-dev zlib1g-dev libhdf5-serial-dev libnetcdf-dev
 ```
-###On Redhat/CentOS 7:
+#####On Redhat/CentOS 7:
 ```
 $ sudo yum install netcdf4-python python-devel hdf5-devel netcdf-devel
 ```
@@ -46,31 +63,31 @@ $ sudo yum install epel-release
 ```
 Then install packages listed above.
 
-###On OSX:
+#####On OSX:
 ```
 $ brew install homebrew/science/netcdf
 ```
-##Step 3: (Optional) Install GIS Dependencies
+####2b: (Optional) Install GIS Dependencies
 If you want to use the GIS preprocessing tools, this section helps you install the dependencies.
 
-### Install GDAL/GEOS/SCIPY:
-#### Ubuntu:
+#####Install GDAL/GEOS/SCIPY:
+######Ubuntu:
 ```
 $ sudo apt-get install gdal-bin libproj-dev libgeos-dev python-scipy
 ```
-#### RedHat/CentOS:
+######RedHat/CentOS:
 ```
 $ sudo yum install gdal proj-devel geos scipy
 ```
-### Install Rtree: 
+#####Install Rtree: 
 See: http://toblerity.org/rtree/install.html
 
-### Install spatial python libraries
+#####Install spatial python libraries
 ```
 # pip install shapely pyproj gdal rtree
 ```
 
-##Step 4: Install RAPIDpy
+##Step 3: Install RAPIDpy
 To get the latest stable version:
 ```
 $ sudo su
