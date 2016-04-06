@@ -90,23 +90,23 @@ See: http://toblerity.org/rtree/install.html
 ##Step 3: Install RAPIDpy
 To get the latest stable version:
 ```
-$ sudo su
-# pip install RAPIDpy
-$ exit
+$ pip install RAPIDpy
 ```
 To install the latest version:
 ```
 $ git clone https://github.com/erdc-cm/RAPIDpy.git
 $ cd RAPIDpy
-$ sudo su
-# python setup.py install
-$ exit
+$ python setup.py install
 ```
 To develop on the latest version:
 ```
 $ git clone https://github.com/erdc-cm/RAPIDpy.git
 $ cd RAPIDpy
+$ python setup.py develop
+```
+Note: If installing on system, use:
+```
 $ sudo su
-# python setup.py develop
-$ exit
+# (install command here)
+# exit
 ```
