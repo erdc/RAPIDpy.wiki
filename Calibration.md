@@ -21,7 +21,7 @@ rapid_manager.generate_usgs_avg_daily_flows_opt(reach_id_gage_id_file=join(main,
 
 ##Muskingum K File
 ###Generate Muskingum Kfac file
-To use this tool, you will need the GIS functions enabled (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation#step-4-optional-install-gis-dependencies).
+To use this tool, you will need the GIS functions enabled (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation).
 
 There are three formula options:
 
