@@ -37,7 +37,7 @@ $ chmod +x miniconda.sh
 $ ./miniconda.sh -b
 $ export PATH=$HOME/miniconda2/bin:$PATH
 $ conda update --yes conda
-$ conda install --yes python=$TRAVIS_PYTHON_VERSION nose numpy scipy netCDF4 gdal shapely
+$ conda install --yes nose numpy scipy netCDF4 gdal shapely
 $ export GDAL_DATA=$HOME/miniconda2/share/gdal
 $ pip install pyproj
 $ conda install --yes -c https://conda.anaconda.org/ioos rtree
