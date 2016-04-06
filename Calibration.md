@@ -30,7 +30,7 @@ There are three formula options:
 3. Eta*River Length/Sqrt(River Slope) - filters outliers using [0.05, 0.95]
 
 ```python
-from RAPIDpy.gis.muksingum import CreateMuskingumKfacFile
+from RAPIDpy.gis.muskingum import CreateMuskingumKfacFile
 if __name__=="__main__":
     in_drainage_line = "/path/to/drainage_line.shp"
     rapid_connect_file = "/path/to/rapid/input/rapid_connect.csv"
@@ -50,7 +50,7 @@ if __name__=="__main__":
 After calibrating with RAPID and you get a value for lambda, use this to
 generate the Muskigum K file.
 ```python
-from RAPIDpy.gis.muksingum import CreateMuskingumKfacFile
+from RAPIDpy.gis.muskingum import CreateMuskingumKfacFile
 if __name__=="__main__":
     in_kfac_file = "/path/to/rapid/input/kfac.csv"
     out_k_file = "/path/to/rapid/input/k.csv"
