@@ -23,6 +23,7 @@ if __name__=="__main__":
                               kfac_length_units="km", #length units (default is km)
                               lambda_k=0.35, #k multiplying factor (default is 0.35)
                               x_value=0.3, #Muskingum X [0-0.5] (default is 0.3)
+                              nhdplus=False, #set to true if you have VAA atributes added (FROMNODE, TONODE, DIVERGENCE)
                              )
 ```
 ##Weight Table Files
