@@ -4,11 +4,6 @@ There are also tools by Esri in ArcMap located here: https://github.com/Esri/pyt
 
 To generate your own network from a DEM see: https://github.com/erdc-cm/RAPIDpy/wiki/Generating-Stream-Network
 
-To learn more about the inputs generated, see:
-
-Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
-http://scholarsarchive.byu.edu/etd/5272
-
 ##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
@@ -65,3 +60,9 @@ if __name__=="__main__":
                           in_rapid_connect=rapid_connect, 
                           out_weight_table=weight_file)
 ```
+
+
+##To learn more about the inputs generated, see:
+
+Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
+http://scholarsarchive.byu.edu/etd/5272
