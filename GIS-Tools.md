@@ -4,6 +4,11 @@ There are also tools by Esri in ArcMap located here: https://github.com/Esri/pyt
 
 To generate your own network from a DEM see: https://github.com/erdc-cm/RAPIDpy/wiki/Generating-Stream-Network
 
+To learn more about the inputs generated, see:
+ 
+Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
+http://scholarsarchive.byu.edu/etd/5272
+
 ##Static RAPID Files
 To prepare the static RAPID files (rapid_connect.csv, riv_bas_id.csv, kfac.csv, k.csv, x.csv, comid_lat_lon_z.csv)
 ```python
@@ -30,11 +35,6 @@ if __name__=="__main__":
 ```
 ##Weight Table Files
 The weight tables are generated using an area weighted method based on Esri's RAPID_Toolbox. 
-
-To learn more, see:
- 
-Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
-http://scholarsarchive.byu.edu/etd/5272
 
 ###To generate the ECMWF weight table files
 ```python
