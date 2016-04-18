@@ -5,7 +5,7 @@ There are also tools by Esri in ArcMap located here: https://github.com/Esri/pyt
 To generate your own network from a DEM see: https://github.com/erdc-cm/RAPIDpy/wiki/Generating-Stream-Network
 
 To learn more about the inputs generated, see:
- 
+
 Snow, Alan Dee, "A New Global Forecasting Model to Produce High-Resolution Stream Forecasts" (2015). All Theses and Dissertations. Paper 5272.
 http://scholarsarchive.byu.edu/etd/5272
 
