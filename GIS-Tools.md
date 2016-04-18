@@ -1,5 +1,7 @@
 For these tools to work, you need GIS dependencies installed (See: https://github.com/erdc-cm/RAPIDpy/wiki/Installation).
 
+There are also tools by Esri in ArcMap located here: https://github.com/Esri/python-toolbox-for-rapid
+
 To generate your own network from a DEM see: https://github.com/erdc-cm/RAPIDpy/wiki/Generating-Stream-Network
 
 ##Static RAPID Files
