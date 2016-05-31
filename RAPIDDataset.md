@@ -77,15 +77,17 @@ This example demonstrates how to get daily streamflow averages as an array
                                               	    )
 ```
 Write Qout timeseries to csv file
-This function simplifies writing time series for each stream reach to a csv file.
+This function simplifies writing time series for each stream reach to a csv file. NOTE: Need either *reach_id* or *reach_index* parameter, but either can be used.
 
 ```python
     #for writing entire time series to file
     qout_nc.write_flows_to_csv('/timeseries/Qout_3624735.csv', 
-		                       reach_id=3624735) #COMID or rivid
-		       
+		                       reach_id=3624735, #COMID or rivid
+		                       ) 
     #if file is CF compliant, you can write out daily average
     qout_nc.write_flows_to_csv('/timeseries/Qout_daily.csv',
 		                       reach_index=20, #index of COMID or rivid (example if you already know index instead if reach_id),
-                               daily=True) #if file is CF compliant, write out daily flows
+                               daily=True, #if file is CF compliant, write out daily flows
+                               mode="mean" #(optional) default is "mean", however "max" is available
+                               )
 ```
