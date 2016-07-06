@@ -30,10 +30,20 @@ Downloaded Cygwin (64-bit) (https://www.cygwin.com/) with these dependencies:
 
 ##Step 2: Install Python Packages
 ###Method 1: Use Anaconda
-####Linux
+####Linux/Mac
 See: https://github.com/erdc-cm/RAPIDpy/blob/master/.travis.yml
+
+#####Download Miniconda
+######Linux
 ```
 $ wget http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh -O miniconda.sh
+```
+######Mac
+```
+$ curl -o miniconda.sh https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
+```
+#####Install Python packages with dependencies
+```
 $ chmod +x miniconda.sh
 $ ./miniconda.sh -b
 $ export PATH=$HOME/miniconda2/bin:$PATH
@@ -43,14 +53,7 @@ $ export GDAL_DATA=$HOME/miniconda2/share/gdal
 $ pip install --upgrade pyproj
 $ conda install --yes -c https://conda.anaconda.org/ioos rtree
 ```
-####Mac
-```
-$ curl -o miniconda.sh https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
-$ chmod +x miniconda.sh
-$ ./miniconda.sh -b
-$ export PATH=$HOME/miniconda2/bin:$PATH
 
-```
 ####Windows
 #####Download & Install Miniconda
 - Go to: http://conda.pydata.org/miniconda.html
