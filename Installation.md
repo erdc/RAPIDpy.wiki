@@ -60,6 +60,7 @@ $ conda install --yes -c https://conda.anaconda.org/ioos rtree
 - Download and run Windows Python 2 version installer
 - Install at C:\Users\YOUR_USERNAME\Miniconda2 or wherever you want
 - Make default python and export to path
+
 #####Install dependencies
 Open CMD window:
 ```
