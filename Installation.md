@@ -65,7 +65,7 @@ $ conda install --yes -c https://conda.anaconda.org/ioos rtree
 Open CMD window:
 ```
 $ conda update --yes conda
-$ conda install --yes nose numpy scipy netCDF4 gdal pyproj
+$ conda install --yes nose numpy scipy netCDF4 gdal pyproj pytz python-dateutil
 $ pip install --upgrade pyproj
 $ conda install --yes -c https://conda.anaconda.org/ioos shapely rtree
 ```
