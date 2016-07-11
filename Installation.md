@@ -23,6 +23,7 @@ Downloaded Cygwin (64-bit) (https://www.cygwin.com/) with these dependencies:
 - netcdf
 - openmpi
 - time
+- wget
 
 ### Installation Steps:
 - Look here for a script to download and install prereqs: http://rapid-hub.org/download.html
