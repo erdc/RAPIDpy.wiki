@@ -90,4 +90,12 @@ This function simplifies writing time series for each stream reach to a csv file
                                daily=True, #if file is CF compliant, write out daily flows
                                mode="mean" #(optional) default is "mean", however "max" is available
                                )
+    #if file is CF compliant, you can filter by date
+    qout_nc.write_flows_to_csv('/timeseries/Qout_daily_date_filter.csv',
+		                       reach_index=20, #index of COMID or rivid (example if you already know index instead if reach_id),
+                               daily=True, #if file is CF compliant, write out daily flows
+                               date_search_start=datetime(2002, 8, 31), #optional start date filter
+                               date_search_end=datetime(2002, 9, 15), #optional end date filter
+                               mode="max" #(optional) default is "mean", however "max" is available
+                               )
 ```
