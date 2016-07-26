@@ -17,8 +17,6 @@ if __name__=="__main__":
                               length_id="LENGTHKM",
                               slope_id="SLOPE",
                               next_down_river_id="NextDownID",
-                              in_catchment=in_catchment,
-                              catchment_river_id="DrainLnID",
                               rapid_output_folder=rapid_folder,
                               kfac_celerity=1000.0/3600.0, #this is the default (1km/hr converted to m/s)
                               kfac_formula_type=3, #default is 3
