@@ -51,8 +51,7 @@ $ export PATH=$HOME/miniconda2/bin:$PATH
 $ conda update --yes conda
 $ conda install --yes nose numpy scipy netCDF4 gdal shapely pyproj
 $ export GDAL_DATA=$HOME/miniconda2/share/gdal
-$ pip install --upgrade pyproj
-$ conda install --yes -c https://conda.anaconda.org/ioos rtree
+$ conda install --yes -c conda_forge rtree
 ```
 
 ####Windows
@@ -67,8 +66,8 @@ Open CMD window:
 ```
 $ conda update --yes conda
 $ conda install --yes nose numpy scipy netCDF4 gdal pyproj pytz python-dateutil
-$ pip install --upgrade pyproj
-$ conda install --yes -c https://conda.anaconda.org/ioos shapely rtree
+$ conda install --yes -c conda-forge rtree
+$ conda install --yes -c anaconda shapely
 ```
 ###Method 2: Manual install
 ####2a: Install netCDF4
